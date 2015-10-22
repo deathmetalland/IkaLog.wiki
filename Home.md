@@ -10,7 +10,7 @@ IkaLog 開発者向け Wiki です。ただ利用するために見てもよい�
 
 ## 開発環境の構築
 
-* [Windows 環境での開発](dev/win)
+* [開発環境の構築(Windows)](開発環境の構築(Windows))
 * [開発環境の構築(Mac)](開発環境の構築(Mac))
 
 ## IkaLog の導入
