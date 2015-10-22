@@ -4,7 +4,7 @@ Welcome to the IkaLog wiki!
 
 ## IkaLog の基本的な考え方
 
-* [基本デザイン](基本デザイン）
+* [基本デザイン](基本デザイン)
 * [IkaLog開発指針](IkaLog開発指針)
 
 ## 開発環境の構築
