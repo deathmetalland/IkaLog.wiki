@@ -86,6 +86,7 @@ if __name__ == "__main__":
 ````
 dhcp44-82:IkaLog_github hasegaw$ python3 IkaLog.py https://dl.dropboxusercontent.com/u/14421778/IkaLog/ikalog_sample.mp4
 ````
+
 出力例
 
 ````
