@@ -1,4 +1,4 @@
-# Mac環境における IkaLog 開発環境の降雨地区
+# Mac環境における IkaLog 開発環境の構築
 
 IkaLog 開発（もしくは実効）に必要な Python 3.4 環境を MacOS X 上に開発するための手順です。
 
