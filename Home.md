@@ -1,6 +1,6 @@
 # IkaLog Developers Wiki
 
-Welcome to the IkaLog wiki!
+IkaLog 開発者向け Wiki です。ただ利用するために見てもよいと思いますが、プログラミングの知識などをもっておらず理解できないという場合は読めないかもしれません
 
 ## IkaLog の基本的な考え方
 
