@@ -38,6 +38,7 @@ dhcp44-82:IkaLog hasegaw$
 dhcp44-82:IkaLog hasegaw$ cp IkaConfig.py.sample IkaConfig.py
 
 dhcp44-82:IkaLog hasegaw$ vim IkaConfig.py
+````
 
 hasegaw が開発に使っている IkaConfig.py
 ````
