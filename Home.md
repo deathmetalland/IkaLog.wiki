@@ -6,6 +6,7 @@ IkaLog 開発者向け Wiki です。ただ利用するために見てもよい�
 
 * [基本デザイン](基本デザイン)
 * [IkaLog開発指針](IkaLog開発指針)
+* [Pull Request ルール](Pull Request ルール)
 
 ## 開発環境の構築
 
