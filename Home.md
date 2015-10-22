@@ -15,9 +15,8 @@ Welcome to the IkaLog wiki!
 ## IkaLog の導入
 
 * [GitHubからのIkaLog導入](GitHubからのIkaLog導入)
-* [IkaMatcher](IkaMatcher)
 
 ## IkaLog の開発
 
 * [既存の認識シーンの調整、テスト](既存の認識シーンの調整、テスト)
-
+* [IkaMatcher](IkaMatcher)
