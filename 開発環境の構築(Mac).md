@@ -16,7 +16,7 @@ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/
 brew install python3
 brew install numpy --with-python3
 brew link numpy
-brew install opencv3 --with-python3
+brew install opencv3 --with-python3 --with-ffmpeg
 brew link opencv3 --force
 
 pip3 install slackweb
