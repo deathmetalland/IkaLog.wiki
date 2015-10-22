@@ -5,4 +5,4 @@ Welcome to the IkaLog wiki!
 
 [Windows 環境での開発](dev/win)
 
-[MacOS X 環境での開発](dev/osx)
+[開発環境の構築(Mac)](開発環境の構築(Mac))
