@@ -1,0 +1,25 @@
+# Pull Request ルール
+
+## 最重要なこと
+
+- [IkaLog開発指針](IkaLog開発指針) を読んでください。
+- 大幅な変更やリファクタリングを行う場合は事前に相談してください。コンフリクトのつじつま合わせたりするのに時間使いたくありません。
+- コミットのついでに前後で気になったところを直しました、ぐらいならコミットが混ざっていても気にしませんが、原則作業ごとにコミットを分割してください。事前相談に従った大幅なリファクタリングはこの限りではありません。
+- IkaLog は hasegaw が趣味で作り始めたプロジェクトですので Pull Request の受付は基本ザルです。まとまった量のコミットは精査に時間がかかったり Pull Request を受けられない可能性があります。 <br> そのような PR を出して反応しなかったりしても怒らないでください。
+
+## 期待されること
+- 私は英語でコミットログを書いていますが日本語でもかまいません。
+- コミットには、そのコミットがだれの責任かを示す Signed-off-by: などをつけてください<br>[git > commit message / signoff > Signed-off-by:を付ける > git commit --signoff](http://qiita.com/7of9/items/9e52c63e36a7e865888a)
+
+````
+commit 1b3ed1a0f489c9faf2a0d0c745378bf92ec90c18
+Author: Takeshi HASEGAWA <hasegaw@example.com>
+Date:   Fri Oct 9 21:08:17 2015 +0900
+
+    Hijacked by Octpus
+
+    Signed-off-by: Takeshi HASEGAWA <hasegaw@example.com>
+````
+
+## あるとうれしいこと
+- 再現手順、使い方、何をもってテストとしたかをお知らせいただけるとこちらもやりやすいです。
