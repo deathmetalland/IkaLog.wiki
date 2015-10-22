@@ -35,6 +35,7 @@ URL:
 
 ## インストール作業
 
+````
 cd c:\IkaLog\Python34\Script
 pip install "C:\IkaLog\Archives\numpy-1.9.2+mkl-cp34-none-win32.whl"
 pip install "C:\IkaLog\Archives\opencv_python-3.0.0-cp34-none-win32.whl"
@@ -44,5 +45,6 @@ pip install requests-oauthlib
 pip install urllib3
 pip install u-msgpack-python
 pip install Pillow
+````
 
 IkaUI を動かす場合はさらに PyYAML, wxPython 3.x の Wheel パッケージを探してきて pip install
