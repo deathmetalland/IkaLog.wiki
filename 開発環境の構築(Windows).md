@@ -1,6 +1,6 @@
 # 開発環境の構築(Windows)
 
-IkaLog 開発（もしくは実効）に必要な Python 3.4 環境を Windows 上に開発するための手順です。
+IkaLog 開発（もしくは実行）に必要な Python 3.4 環境を Windows 上に開発するための手順です。
 
 下記は Python 3.4 を C:\IkaLog\python34\ に新規インストールする前提の解説
 
@@ -45,6 +45,7 @@ pip install requests-oauthlib
 pip install urllib3
 pip install u-msgpack-python
 pip install Pillow
+pip install tornado
 ````
 
 IkaUI を動かす場合はさらに PyYAML, wxPython 3.x の Wheel パッケージを探してきて pip install
