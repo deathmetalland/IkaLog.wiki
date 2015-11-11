@@ -25,6 +25,7 @@ pip3 install requests-oauthlib
 pip3 install urllib3
 pip3 install u-msgpack-python
 pip3 install Pillow
+pip3 install tornado
 ````
 
 IkaUI のテストに必要なパッケージ
